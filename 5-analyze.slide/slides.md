@@ -1,8 +1,8 @@
 ---
-title: 5 Analyze
+title: "5% of the Rows, Most of the Answer: Cheaper ANALYZE for Huge Tables"
 info: |
-  ## 5 Analyze
-  TODO: describe the talk in one sentence.
+  ## 5% of the Rows, Most of the Answer
+  Cheaper ANALYZE for Huge Tables
 class: text-center
 drawings:
   persist: false
@@ -11,9 +11,9 @@ colorSchema: light
 duration: 40min
 ---
 
-# 5 Analyze
+# 5% of the Rows,<br/>Most of the Answer
 
-TODO: subtitle
+Cheaper ANALYZE for Huge Tables
 
 [DONGPO LIU](https://github.com/0xPoe)
 
